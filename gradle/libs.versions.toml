@@ -2,7 +2,7 @@
 coroutines = "1.11.0"
 junit = "6.1.3"
 komapper = "7.0.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.14"
 quarkus = "3.40.2"
 spring-boot = "4.2.0"
