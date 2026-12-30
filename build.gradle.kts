@@ -65,6 +65,8 @@ allprojects {
 subprojects {
     apply(plugin = "org.jetbrains.kotlin.jvm")
 
+    val javaVersion = if (project.name == "quarkus-jdbc") 21 else 17
+
     dependencies {
         implementation(platform(catalog.kotlinx.coroutines.bom))
         testImplementation(kotlin("test"))
@@ -84,12 +86,12 @@ subprojects {
 
         withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
             compilerOptions {
-                jvmTarget.set(JvmTarget.JVM_17)
+                jvmTarget.set(JvmTarget.fromTarget(javaVersion.toString()))
             }
         }
 
         withType<JavaCompile>().configureEach {
-            options.release.set(17)
+            options.release.set(javaVersion)
         }
     }
 }

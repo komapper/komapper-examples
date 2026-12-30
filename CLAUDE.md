@@ -6,10 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is the Komapper Examples repository demonstrating various ways to use Komapper, a Kotlin SQL Mapper library. The repository contains 10 example projects showcasing different frameworks and database access patterns.
 
-- **Komapper Version**: 7.0.0
-- **Kotlin Version**: 2.4.0
-- **Java Target**: 17
-- **Build Tool**: Gradle 9.3.0 with Kotlin DSL
+- **Komapper Version**: 8.0.1
+- **Kotlin Version**: 2.5.0
+- **Java Target**: 17 (21 for `quarkus-jdbc`, which is included in the build only when Gradle runs on Java 21 or later)
+- **Build Tool**: Gradle 9.9.4 with Kotlin DSL
 
 ## Common Development Commands
 
@@ -100,9 +100,9 @@ Each example is a separate Gradle subproject demonstrating specific Komapper fea
 
 ### Dependencies and Versions
 All dependency versions are centralized in `gradle/libs.versions.toml`. Key frameworks:
-- Spring Boot: 4.1.0
-- Quarkus: 3.36.2
-- Ktor: 3.4.0
+- Spring Boot: 4.2.1
+- Quarkus: 4.0.2.1
+- Ktor: 3.6.3
 - Testing: JUnit 6, Testcontainers
 
 ### Important Files
