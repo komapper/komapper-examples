@@ -15,7 +15,7 @@ $ ./gradlew :quarkus-jdbc:quarkusDev
 First compile it:
 
 ```sh
-$ ./gradlew :quarkus-jdbc:build -Dquarkus.package.type=native
+$ ./gradlew :quarkus-jdbc:build -Dquarkus.native.enabled=true -Dquarkus.package.jar.enabled=false
 ```
 
 Next we need to make sure you have a PostgreSQL instance running:

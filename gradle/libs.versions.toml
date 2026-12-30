@@ -48,7 +48,7 @@ ktor-server-test-host = { module = "io.ktor:ktor-server-test-host" }
 quarkus-bom = { module = "io.quarkus:quarkus-bom", version.ref = "quarkus" }
 quarkus-jdbc-h2 = { module = "io.quarkus:quarkus-jdbc-h2" }
 quarkus-jdbc-postgresql = { module = "io.quarkus:quarkus-jdbc-postgresql" }
-quarkus-junit5 = { module = "io.quarkus:quarkus-junit5" }
+quarkus-junit = { module = "io.quarkus:quarkus-junit" }
 quarkus-kotlin = { module = "io.quarkus:quarkus-kotlin" }
 quarkus-resteasy = { module = "io.quarkus:quarkus-resteasy" }
 quarkus-resteasy-jsonb = { module = "io.quarkus:quarkus-resteasy-jsonb" }

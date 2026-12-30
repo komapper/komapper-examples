@@ -19,14 +19,14 @@ dependencies {
     implementation(libs.komapper.dialect.postgresql.jdbc)
     ksp(libs.komapper.processor)
     kspTest(libs.komapper.processor)
-    testImplementation(libs.quarkus.junit5)
+    testImplementation(libs.quarkus.junit)
     testImplementation(libs.rest.assured)
     testImplementation(libs.quarkus.jdbc.h2)
     testImplementation(libs.komapper.dialect.h2.jdbc)
 }
 
 ksp {
-    arg("komapper.namingStrategy", "UPPER_SNAKE_CASE")
+    arg("komapper.namingStrategy", "lower_snake_case")
 }
 
 allOpen {
