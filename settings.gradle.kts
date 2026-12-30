@@ -16,4 +16,7 @@ include("comparison-with-exposed")
 include("repository-pattern-jdbc")
 include("jpetstore")
 include("kweet")
-include("quarkus-jdbc")
+// Quarkus 4 requires Java 21 or later. The other projects can be built with Java 17.
+if (JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_21)) {
+    include("quarkus-jdbc")
+}
