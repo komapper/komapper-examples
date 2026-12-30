@@ -32,3 +32,9 @@ dependencyManagement {
         dependency("org.jetbrains.kotlinx:kotlinx-coroutines-jdk8:${libs.versions.coroutines.get()}")
     }
 }
+
+// Both Spring Boot projects extract the GraalVM reachability metadata into the same directory
+// under the Gradle user home without locking, so running these tasks in parallel can fail.
+tasks.named("collectReachabilityMetadata") {
+    mustRunAfter(":spring-boot-jdbc:collectReachabilityMetadata")
+}
